@@ -2088,7 +2088,8 @@ body:has(.hero, .page-hero) .navbar:not(.scrolled) {
   color: #666;
   font-size: .97rem;
   line-height: 1.8;
-  margin-bottom: 28px
+  margin-bottom: 28px;
+  text-align: justify;
 }
 
 .features-section h3 {
