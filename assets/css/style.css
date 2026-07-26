@@ -2018,12 +2018,14 @@ body:has(.hero, .page-hero) .navbar:not(.scrolled) {
   border-radius: 20px;
   overflow: hidden;
   border: 1px solid rgba(212, 168, 67, .2);
-  background: linear-gradient(135deg, #F9F2E8, #FFF8F0)
+  background: linear-gradient(135deg, #F9F2E8, #FFF8F0);
+  aspect-ratio: 4 / 3;
 }
 
 .product-main-img img {
   width: 100%;
-  height: auto;
+  height: 100%;
+  object-fit: cover;
   display: block;
 }
 
@@ -2035,9 +2037,11 @@ body:has(.hero, .page-hero) .navbar:not(.scrolled) {
 }
 
 .gallery-thumbs img {
-  height: 62px;
-  width: auto;
+  height: 72px;
+  width: 72px;
+  object-fit: cover;
   border-radius: 8px;
+  cursor: pointer;
   cursor: pointer;
   border: 2px solid rgba(212, 168, 67, .15);
   background-color: #fff;
