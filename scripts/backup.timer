@@ -1,0 +1,10 @@
+[Unit]
+Description=Guruji Chair Backup Timer
+Requires=guruji.service
+
+[Timer]
+OnCalendar=daily
+Persistent=true
+
+[Install]
+WantedBy=timers.target

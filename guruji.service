@@ -1,0 +1,32 @@
+[Unit]
+Description=Guruji Chair Flask Application
+After=network.target
+
+[Service]
+Type=simple
+User=shubhguruji
+Group=shubhguruji
+WorkingDirectory=/var/www/html/guruji
+Environment="PATH=/var/www/html/guruji/venv/bin"
+EnvironmentFile=/var/www/html/guruji/.env
+
+ExecStart=/var/www/html/guruji/venv/bin/gunicorn --bind 127.0.0.1:5000 --workers 3 admin_app:app
+ExecReload=/bin/kill -s HUP $MAINPID
+ExecStop=/bin/kill -s TERM $MAINPID
+
+Restart=always
+RestartSec=10
+
+# Security settings - updated to allow writing static files
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=full
+ReadWritePaths=/var/www/html/guruji /var/www/html/guruji/data /var/www/html/guruji/logs /var/www/html/guruji/images
+
+# Logging
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=guruji
+
+[Install]
+WantedBy=multi-user.target

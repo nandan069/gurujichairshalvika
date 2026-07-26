@@ -1,0 +1,11 @@
+[Unit]
+Description=Guruji Chair Daily Backup
+ConditionPathExists=/var/www/html/guruji
+
+[Service]
+Type=oneshot
+ExecStart=/var/www/html/guruji/scripts/backup.sh
+User=root
+
+[Install]
+WantedBy=multi-user.target
