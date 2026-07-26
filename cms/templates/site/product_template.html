@@ -48,10 +48,10 @@
   <!-- Favicon -->
   <link rel="icon" type="image/svg+xml"
     href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🪑</text></svg>">
-   <link rel="apple-touch-icon" href="images/hero-chair.webp">
+   <link rel="apple-touch-icon" href="/images/hero-chair.webp">
 
   <!-- Stylesheet -->
-  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="/assets/css/style.css">
 
 </head>
 
@@ -59,17 +59,17 @@
   <div class="card-overlay" id="cardOverlay"></div>
   <nav class="navbar" id="navbar">
     <div class="nav-container">
-      <a href="index" class="nav-logo" aria-label="Guruji Chair Home">
+      <a href="/" class="nav-logo" aria-label="Guruji Chair Home">
         <div class="logo-icon">ॐ</div>
         <div class="logo-text">Guruji<span>Chair</span></div>
       </a>
       <div class="nav-links" id="navLinks">
-        <a href="index">Home</a>
-        <a href="products">Products</a>
-        <a href="categories">Categories</a>
-        <a href="about">About</a>
-        <a href="contact">Contact</a>
-        <a href="contact" class="nav-cta">Shop Now</a>
+        <a href="/">Home</a>
+        <a href="/products">Products</a>
+        <a href="/categories">Categories</a>
+        <a href="/about">About</a>
+        <a href="/contact">Contact</a>
+        <a href="/contact" class="nav-cta">Shop Now</a>
       </div>
       <div class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu">
         <span></span><span></span><span></span>
@@ -79,8 +79,8 @@
 
   <section class="product-detail">
     <div class="breadcrumb">
-      <a href="index">Home</a><span class="sep">›</span>
-      <a href="products">Products</a><span class="sep">›</span>
+      <a href="/">Home</a><span class="sep">›</span>
+      <a href="/products">Products</a><span class="sep">›</span>
       <span>{{ product.name }}</span>
     </div>
     <div class="product-detail-inner">
@@ -100,15 +100,15 @@
             })();
           </script>
           {% endif %}
-          <img id="main-img" src="{{ product.image_main }}" alt="{{ product.name }}" width="600" height="450">
+          <img id="main-img" src="/{{ product.image_main }}" alt="{{ product.name }}" width="600" height="450">
         </div>
         {% if product.images_gallery %}
         <div class="gallery-thumbs">
-          <img src="{{ product.image_main }}" alt="{{ product.name }} view 1" loading="lazy"
-            onclick="changeMain('{{ product.image_main }}')" onerror="this.style.display='none'" class="active">
+          <img src="/{{ product.image_main }}" alt="{{ product.name }} view 1" loading="lazy"
+            onclick="changeMain('/{{ product.image_main }}')" onerror="this.style.display='none'" class="active">
           {% for img in product.images_gallery.split(',') %}
           {% if img %}
-          <img src="{{ img }}" alt="{{ product.name }} view" loading="lazy" onclick="changeMain('{{ img }}')"
+          <img src="/{{ img }}" alt="{{ product.name }} view" loading="lazy" onclick="changeMain('/{{ img }}')"
             onerror="this.style.display='none'">
           {% endif %}
           {% endfor %}
@@ -143,7 +143,7 @@
           <a href="tel:+918954546427" class="btn-contact-action">📞 Call for best price</a>
           <a href="https://wa.me/918954546427" class="btn-whatsapp">💬 WhatsApp</a>
         </div>
-        <a href="products" class="back-btn">← Back to Products</a>
+        <a href="/products" class="back-btn">← Back to Products</a>
 
       </div>
     </div>
@@ -179,21 +179,21 @@
           <div class="footer-col">
             <h4>Quick Links</h4>
             <ul>
-              <li><a href="index">Home</a></li>
-              <li><a href="index#about">About Us</a></li>
-              <li><a href="products">Products</a></li>
-              <li><a href="categories">Categories</a></li>
-              <li><a href="contact">Contact</a></li>
+              <li><a href="/">Home</a></li>
+              <li><a href="/#about">About Us</a></li>
+              <li><a href="/products">Products</a></li>
+              <li><a href="/categories">Categories</a></li>
+              <li><a href="/contact">Contact</a></li>
             </ul>
           </div>
           <div class="footer-col">
             <h4>Categories</h4>
             <ul>
-              <li><a href="categories">Meditation Chairs</a></li>
-              <li><a href="categories">Puja Chairs</a></li>
-              <li><a href="categories">Floor Chairs</a></li>
-              <li><a href="categories">Royal Collection</a></li>
-              <li><a href="contact">Custom Orders</a></li>
+              <li><a href="/categories">Meditation Chairs</a></li>
+              <li><a href="/categories">Puja Chairs</a></li>
+              <li><a href="/categories">Floor Chairs</a></li>
+              <li><a href="/categories">Royal Collection</a></li>
+              <li><a href="/contact">Custom Orders</a></li>
             </ul>
           </div>
           <div class="footer-col footer-newsletter">
@@ -212,9 +212,9 @@
       <div class="footer-bottom">
         <p>© 2026 GurujiChair.in — Crafted with 🙏 in India</p>
         <div class="footer-links">
-          <a href="privacy-policy">Privacy Policy</a>
-          <a href="terms-of-service">Terms of Service</a>
-          <a href="shipping-info">Shipping Info</a>
+          <a href="/privacy-policy">Privacy Policy</a>
+          <a href="/terms-of-service">Terms of Service</a>
+          <a href="/shipping-info">Shipping Info</a>
         </div>
       </div>
     </div>
